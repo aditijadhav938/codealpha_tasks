@@ -9,6 +9,7 @@ This repository contains my completed tasks for the **CodeAlpha Python Programmi
 | 1 | Hangman Game | Guess a secret word one letter at a time, with 6 wrong guesses allowed | [Task1_Hangman](Task1_Hangman) |
 | 2 | Stock Portfolio Tracker | Calculates total investment from hardcoded stock prices (₹) and saves a txt/csv report | [Task2_StockPortfolioTracker](Task2_StockPortfolioTracker) |
 | 3 | Task Automation | Moves all JPG images from one folder to another, safely and without overwriting | [Task3_TaskAutomation](Task3_TaskAutomation) |
+| 4 | Basic Chatbot | A rule-based chatbot that replies to greetings, questions and goodbyes | [Task4_Chatbot](Task4_Chatbot) |
 
 ## Requirements
 
@@ -37,11 +38,14 @@ codealpha_tasks/
 ├── Task2_StockPortfolioTracker/
 │   ├── stock_portfolio_tracker.py
 │   └── README.md
-└── Task3_TaskAutomation/
-    ├── jpg_organizer.py
+├── Task3_TaskAutomation/
+│   ├── jpg_organizer.py
+│   └── README.md
+└── Task4_Chatbot/
+    ├── chatbot.py
     └── README.md
 ```
 
 ## Author
 
-Built by Aditi Jadhav during the CodeAlpha Python Programming Internship.
+Built by Aditi Adhikrao Jadhav during the CodeAlpha Python Programming Internship.
